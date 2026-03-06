@@ -153,7 +153,7 @@ export function Home() {
             >
              <div className="relative rounded-3xl overflow-hidden shadow-2xl">
   <ImageWithFallback
-    src="/imgs/homeimg1.jpeg"
+    src="https://panicky-jade-xrsbk5hywf.edgeone.app/homeimg2.jpeg"
     alt="Helping communities"
     className="w-full h-full object-cover"
   />
